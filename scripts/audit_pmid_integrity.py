@@ -2154,6 +2154,12 @@ _INTERVENTION_KEYWORDS: dict[str, tuple[str, ...]] = {
     "Testosterone Replacement Therapy": ('testosterone replacement therapy', 'testosterone', 'replacement', 'therapy',),
     "Testosterone Replacement Therapy": ('testosterone replacement therapy', 'testosterone', 'replacement', 'therapy',),
     "Testosterone Replacement Therapy": ('testosterone replacement therapy', 'testosterone', 'replacement', 'therapy',),
+    "DIM Supplement": ('dim supplement', 'dim', 'supplement',),
+    "Yellow Dock": ('yellow dock', 'yellow', 'dock',),
+    "Psoralen": ('psoralen',),
+    "Bulgur": ('bulgur',),
+    "Lamb": ('lamb',),
+    "Split Peas": ('split peas', 'split', 'peas',),
 }
 
 
